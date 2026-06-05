@@ -1,4 +1,4 @@
-### 💻 2-1. 구현 및 기여한 핵심 코드 (Core Code)
+### 2-1. 구현 및 기여한 핵심 코드 (Core Code)
 
 한국어 환경에서 LLM의 토큰을 최적화하고 문맥을 명확히 전달하기 위해 오픈소스에 직접 추가 및 보완한 `PromptTemplate` 및 `FewShotPromptTemplate` 구현 코드입니다.
 
