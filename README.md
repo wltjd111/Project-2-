@@ -21,7 +21,7 @@
 * **작업 내용 (Changes):** 1. `docs/docs/modules/model_io/prompts/` 경로 내에 한국어 환경에 최적화된 프롬프트 템플릿 예제 코드 및 주의사항(조사 처리, 줄바꿈 매핑 등) 문서 추가.
   2. 한국어 토크나이저 특성을 고려한 Few-shot 예제 스크립트 작성 및 반영.
 * **관련 링크:**
-  * **Forked Repository:** `https://github.com/wltjd111/langchain`
+  * **Forked Repository:** 'https://github.com/wltjd111/Project-2-/blob/main/project2'
   * **Pull Request:** `#PR_NUMBER (Document: Add Korean localization guide for prompt templates)`
 
 ---
